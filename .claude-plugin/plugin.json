@@ -1,0 +1,10 @@
+{
+  "name": "oria-marimekko-chart",
+  "description": "Check Marimekko chart data and draft a sourced brief for a variable-width stacked chart.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Oria (Oria One Inc.)"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/ArsenOria/oria-marimekko-chart-skills"
+}

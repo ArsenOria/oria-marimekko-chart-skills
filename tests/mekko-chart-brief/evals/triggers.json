@@ -1,0 +1,12 @@
+{
+  "should_trigger": [
+    "Use this Ready validation report to draft a Marimekko chart brief.",
+    "Specify widths, heights, and rectangle areas for the checked Mekko matrix.",
+    "Write the chart labels, source, and takeaway from the validated Marimekko report."
+  ],
+  "should_not_trigger": [
+    "Audit these raw chart inputs for missing segments and mismatched totals.",
+    "Redesign my PowerPoint cover slide.",
+    "Make a map of retail locations."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "skill-comparison",
+  "right_title": "Oria connector",
+  "right_kind": "documented",
+  "story": {
+    "headline": ["Marimekko", "chart"],
+    "description": "Check group totals and segment shares, then prepare a sourced chart brief.",
+    "result": {
+      "label": "Claude data validation",
+      "value": "200 registrations",
+      "detail": "Adult Fitness: 35 registrations, 70% of Fitness and 17.5% of the total."
+    },
+    "draft": {
+      "label": "Source registration ledger",
+      "headline": "October recreation classes",
+      "rows": [["Arts / Fitness totals", "60 / 50"], ["Outdoors / Skills totals", "40 / 50"], ["Registration segments", "Adult / Youth / Family"]],
+      "note": "Group width is share of all registrations. Segment height is share within its group.",
+      "highlight": false
+    },
+    "slide": {
+      "eyebrow": "October 2026 / Recreation registrations",
+      "headline": "Adult Fitness is the largest cell",
+      "label": "Illustrative chart brief for Oria",
+      "exhibit": {"type": "mekko", "segments": ["Adult", "Youth", "Family"], "groups": [{"label": "Arts", "values": [30, 20, 10]}, {"label": "Fitness", "values": [35, 10, 5]}, {"label": "Outdoors", "values": [10, 25, 5]}, {"label": "Skills", "values": [15, 25, 10]}]},
+      "note": "Synthetic registration ledger, October tab, rows 4–7. Adult Fitness: 35 of 200."
+    },
+    "flow": ["Validate group and segment totals", "Specify widths and within-group shares", "Use the chart brief with Oria"]
+  }
+}

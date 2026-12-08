@@ -1,0 +1,14 @@
+{
+  "name": "oria-marimekko-chart-skills",
+  "owner": {
+    "name": "Oria (Oria One Inc.)"
+  },
+  "plugins": [
+    {
+      "name": "oria-marimekko-chart",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Check Marimekko chart data and draft a sourced brief for a variable-width stacked chart."
+    }
+  ]
+}

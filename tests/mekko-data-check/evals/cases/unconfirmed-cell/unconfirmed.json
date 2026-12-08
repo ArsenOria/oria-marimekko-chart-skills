@@ -1,0 +1,76 @@
+{
+  "title": "Recreation class registrations",
+  "period": "October 2026",
+  "unit": "registrations",
+  "source": "Synthetic recreation registration ledger, October tab, rows 4–7",
+  "segments": [
+    {
+      "id": "adult",
+      "label": "Adult"
+    },
+    {
+      "id": "youth",
+      "label": "Youth"
+    },
+    {
+      "id": "family",
+      "label": "Family"
+    }
+  ],
+  "groups": [
+    {
+      "id": "arts",
+      "label": "Arts",
+      "values": {
+        "adult": 30,
+        "youth": null,
+        "family": 0
+      },
+      "declared_total": 60,
+      "declared_width_pct": "30.00"
+    },
+    {
+      "id": "fitness",
+      "label": "Fitness",
+      "values": {
+        "adult": 35,
+        "youth": 10,
+        "family": 5
+      },
+      "declared_total": 50,
+      "declared_width_pct": "25.00",
+      "declared_mix_pct": {
+        "adult": "70.00"
+      },
+      "declared_area_pct": {
+        "adult": "17.50"
+      }
+    },
+    {
+      "id": "outdoors",
+      "label": "Outdoors",
+      "values": {
+        "adult": 10,
+        "youth": 25,
+        "family": 5
+      },
+      "declared_total": 40
+    },
+    {
+      "id": "skills",
+      "label": "Skills",
+      "values": {
+        "adult": 15,
+        "youth": 25,
+        "family": 10
+      },
+      "declared_total": 50
+    }
+  ],
+  "declared_total": 200,
+  "declared_segment_totals": {
+    "adult": 90,
+    "youth": 80,
+    "family": 30
+  }
+}

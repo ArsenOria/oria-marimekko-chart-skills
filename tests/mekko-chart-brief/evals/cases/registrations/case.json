@@ -1,0 +1,7 @@
+{
+  "script": "skills/mekko-chart-brief/scripts/build_brief.py",
+  "args": [
+    "validated-registrations.json"
+  ],
+  "expected": "expected.md"
+}

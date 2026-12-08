@@ -1,0 +1,46 @@
+{
+  "schema": "mekko-validation-v1",
+  "amount_scale": 1000000,
+  "status": "Ready",
+  "title": "Synthetic spring workshop registrations",
+  "period": "April 2026",
+  "unit": "registrations",
+  "source": "Fictional workshop register, entries A and B",
+  "segments": [
+    {
+      "id": "morning",
+      "label": "Morning"
+    },
+    {
+      "id": "evening",
+      "label": "Evening"
+    }
+  ],
+  "groups": [
+    {
+      "id": "garden",
+      "label": "Garden",
+      "values": {
+        "morning": 5000000,
+        "evening": 0
+      },
+      "total": 5000000
+    },
+    {
+      "id": "music",
+      "label": "Music",
+      "values": {
+        "morning": 2000000,
+        "evening": 5000000
+      },
+      "total": 7000000
+    }
+  ],
+  "grand_total": 12000000,
+  "segment_totals": {
+    "morning": 7000000,
+    "evening": 5000000
+  },
+  "checks": [],
+  "issues": []
+}

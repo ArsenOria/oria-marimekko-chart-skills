@@ -1,0 +1,56 @@
+{
+  "project": "Oria - Marimekko Chart Claude Skills",
+  "license": "MIT",
+  "year": 2026,
+  "holder": "Oria One Inc.",
+  "version": "0.1.0",
+  "release_date": "2026-12-08",
+  "release_summary": [
+    "Validate common-unit Marimekko inputs and reconcile declared totals and shares.",
+    "Build a chart brief with exact-value denominators, labels, source, and a largest-cell takeaway.",
+    "Ship original synthetic data, four exact-output evals, and two installed Claude Code run records."
+  ],
+  "independent": false,
+  "sources": [
+    {
+      "name": "Oria",
+      "url": "https://www.oria.one/",
+      "role": "Published Oria branding and product identity."
+    },
+    {
+      "name": "Oria connection FAQ",
+      "url": "https://www.oria.one/docs/connect/faq",
+      "role": "PowerPoint desktop and web behavior, and editable exports from Claude and ChatGPT connectors."
+    },
+    {
+      "name": "Oria billing and usage",
+      "url": "https://www.oria.one/docs/billing/overview",
+      "role": "Plan and usage details for the separate product."
+    },
+    {
+      "name": "Oria support",
+      "url": "https://www.oria.one/docs/help/contact",
+      "role": "Published contact address for the maintainers."
+    },
+    {
+      "name": "Qlik Mekko chart",
+      "url": "https://help.qlik.com/en-US/sense/May2026/Subsystems/Hub/Content/Sense_Hub/Visualizations/Mekko-Chart/mekko-chart.htm",
+      "role": "Marimekko group width and within-group segment geometry."
+    },
+    {
+      "name": "Tableau Marimekko chart introduction",
+      "url": "https://www.tableau.com/blog/introduction-marimekko-chart-many-colors-and-many-names-58111",
+      "role": "Variable-width stacked chart design and interpretation."
+    },
+    {
+      "name": "Claude Code plugin marketplaces",
+      "url": "https://code.claude.com/docs/en/plugins/create-marketplace",
+      "role": "Marketplace and plugin manifest format."
+    }
+  ],
+  "security": {
+    "mode": "email",
+    "address": "support@oria.one"
+  },
+  "python_unittest": true
+}

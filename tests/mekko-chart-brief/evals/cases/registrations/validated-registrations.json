@@ -1,0 +1,146 @@
+{
+  "schema": "mekko-validation-v1",
+  "amount_scale": 1000000,
+  "status": "Ready",
+  "title": "Recreation class registrations",
+  "period": "October 2026",
+  "unit": "registrations",
+  "source": "Synthetic recreation registration ledger, October tab, rows 4–7",
+  "segments": [
+    {
+      "id": "adult",
+      "label": "Adult"
+    },
+    {
+      "id": "youth",
+      "label": "Youth"
+    },
+    {
+      "id": "family",
+      "label": "Family"
+    }
+  ],
+  "groups": [
+    {
+      "id": "arts",
+      "label": "Arts",
+      "values": {
+        "adult": 30000000,
+        "youth": 20000000,
+        "family": 10000000
+      },
+      "total": 60000000
+    },
+    {
+      "id": "fitness",
+      "label": "Fitness",
+      "values": {
+        "adult": 35000000,
+        "youth": 10000000,
+        "family": 5000000
+      },
+      "total": 50000000
+    },
+    {
+      "id": "outdoors",
+      "label": "Outdoors",
+      "values": {
+        "adult": 10000000,
+        "youth": 25000000,
+        "family": 5000000
+      },
+      "total": 40000000
+    },
+    {
+      "id": "skills",
+      "label": "Skills",
+      "values": {
+        "adult": 15000000,
+        "youth": 25000000,
+        "family": 10000000
+      },
+      "total": 50000000
+    }
+  ],
+  "grand_total": 200000000,
+  "segment_totals": {
+    "adult": 90000000,
+    "youth": 80000000,
+    "family": 30000000
+  },
+  "checks": [
+    {
+      "field": "Arts total",
+      "declared": "60",
+      "observed": "60",
+      "status": "Match"
+    },
+    {
+      "field": "Arts width",
+      "declared": "30.00%",
+      "observed": "30.00%",
+      "status": "Match"
+    },
+    {
+      "field": "Fitness total",
+      "declared": "50",
+      "observed": "50",
+      "status": "Match"
+    },
+    {
+      "field": "Fitness width",
+      "declared": "25.00%",
+      "observed": "25.00%",
+      "status": "Match"
+    },
+    {
+      "field": "Fitness/adult within-group share",
+      "declared": "70.00%",
+      "observed": "70.00%",
+      "status": "Match"
+    },
+    {
+      "field": "Fitness/adult area share",
+      "declared": "17.50%",
+      "observed": "17.50%",
+      "status": "Match"
+    },
+    {
+      "field": "Outdoors total",
+      "declared": "40",
+      "observed": "40",
+      "status": "Match"
+    },
+    {
+      "field": "Skills total",
+      "declared": "50",
+      "observed": "50",
+      "status": "Match"
+    },
+    {
+      "field": "Grand total",
+      "declared": "200",
+      "observed": "200",
+      "status": "Match"
+    },
+    {
+      "field": "Adult segment total",
+      "declared": "90",
+      "observed": "90",
+      "status": "Match"
+    },
+    {
+      "field": "Youth segment total",
+      "declared": "80",
+      "observed": "80",
+      "status": "Match"
+    },
+    {
+      "field": "Family segment total",
+      "declared": "30",
+      "observed": "30",
+      "status": "Match"
+    }
+  ],
+  "issues": []
+}

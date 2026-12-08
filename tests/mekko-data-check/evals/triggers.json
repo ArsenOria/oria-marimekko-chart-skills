@@ -1,0 +1,12 @@
+{
+  "should_trigger": [
+    "Audit the supplied Mekko JSON for missing registration cells and check the declared totals.",
+    "Validate the group widths and within-column shares in this Marimekko matrix.",
+    "Check which group totals and area shares agree with my source values."
+  ],
+  "should_not_trigger": [
+    "Write a Marimekko chart brief from this Ready validation JSON.",
+    "Find the highest-volume vendors in today’s news.",
+    "Calculate a company’s TAM and SAM from assumptions."
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "script": "skills/mekko-data-check/scripts/validate_matrix.py",
+  "args": [
+    "unconfirmed.json"
+  ],
+  "expected": "expected.md"
+}

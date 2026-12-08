@@ -1,0 +1,34 @@
+{
+  "title": "Synthetic spring workshop registrations",
+  "period": "April 2026",
+  "unit": "registrations",
+  "source": "Fictional workshop register, entries A and B",
+  "segments": [
+    {
+      "id": "morning",
+      "label": "Morning"
+    },
+    {
+      "id": "evening",
+      "label": "Evening"
+    }
+  ],
+  "groups": [
+    {
+      "id": "garden",
+      "label": "Garden",
+      "values": {
+        "morning": 5,
+        "evening": 0
+      }
+    },
+    {
+      "id": "music",
+      "label": "Music",
+      "values": {
+        "morning": 2,
+        "evening": 5
+      }
+    }
+  ]
+}
